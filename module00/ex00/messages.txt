@@ -1,0 +1,202 @@
+Message 1
+
+Tool used: ChatGPT
+
+====================
+
+Original prompt: Write me an email for my boss
+
+====================
+
+Result: 
+
+The ai didn't give me an email , he asked me what the email be about and give me some suggestion  and ask me about more details like situation , tone , .. 
+
+====================
+
+Improved prompt: 
+
+I am a project manager at Lumio, a company that makes lamps and lighting. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I have decided to move with the company.
+Write a professional and polite email to my manager, Marek, asking him to clarify the relocation details, including the exact moving date, what employees need to prepare, and which moving expenses will be covered by the company.Keep the email concise and clear.
+
+==================== 
+
+Result: 
+
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio’s headquarters will be relocating from Light City to Magrathea in five weeks, I would like to confirm a few details regarding the move.
+
+Could you please clarify the following:
+
+- What is the exact relocation date?
+- What preparations are employees expected to make before the move?
+- Which relocation expenses, such as transportation and accommodation, will be covered by the company?
+
+I have decided to relocate with the company and would appreciate any information or guidance to help me prepare accordingly.
+
+Thank you for your time and assistance. I look forward to hearing from you.
+
+Best regards,
+Project Manager
+Lumio
+
+====================
+
+What made the difference: 
+
+Adding specific context about my situation and what I need to know helped the AI generate a more relevant and useful email.
+
+----------------------------------------------------------------------
+Message 2
+
+Tool used: ChatGPT
+
+====================
+
+Original prompt: Dinner idea
+
+====================
+
+Result: 
+
+The ai asked me if I want a delicious, easy dinner tonight? And give me 4 suggestions with a brief for every suggest , and ask about my mood to help me choose one .
+
+
+====================
+
+Improved prompt: 
+
+I need a dinner idea for my family of four: two adults and two children aged 9 and 6. We are preparing to move to Magrathea in five weeks, so we are busy packing and have limited time to cook. We enjoy simple homemade meals, especially chicken, rice, and vegetables.Suggest one delicious, healthy, and child-friendly dinner that takes no more than 30 minutes to prepare. Include the ingredients and step-by-step preparation instructions.
+
+==================== 
+
+Result: 
+
+I'd recommend one-pan lemon garlic chicken and vegetable rice. It's delicious, nutritious, colourful, and requires minimal washing up—perfect for a busy family preparing for a move!
+
+
+🍋 One-pan chicken & vegetable rice
+Healthy & family-friendly
+One pan
+30 minutes
+
+Serves: 4 people (2 adults and 2 children)
+
+Preparation and cooking time: 25–30 minutes
+Ingredients
+- 400 g boneless, skinless chicken breast, cut into small cubes
+- 1½ cups long-grain rice, rinsed
+- 1 small carrot, diced
+- ½ cup frozen peas
+- ½ cup broccoli florets, chopped small
+- 1 small onion, finely chopped
+- 2 garlic cloves, minced
+- 2½ cups low-sodium chicken stock
+- 1 tablespoon olive oil
+- ½ teaspoon paprika
+- ½ teaspoon dried oregano
+- Juice of ½ lemon
+- A little black pepper
+- A pinch of salt (optional)
+- Fresh parsley for garnish (optional)
+
+Step-by-step preparation
+
+Step 1 – Prepare the chicken (5 minutes)
+
+Cut the chicken into small, evenly sized cubes. Season with paprika, oregano, and a little black pepper.
+
+Step 2 – Cook the chicken (5 minutes)
+
+Heat olive oil in a large deep pan. Add chicken and cook, stirring, until lightly golden on the outside. Remove temporarily and set aside.
+
+Step 3 – Add the vegetables (3 minutes)
+
+In the same pan, add onion, garlic, carrots, peas, and broccoli. Stir for about 3 minutes.
+
+Step 4 – Add rice and stock (2 minutes)
+
+Add the rinsed rice and chicken stock. Stir everything together, then return the chicken to the pan.
+
+Step 5 – Cook until ready (12–15 minutes)
+
+Bring to a gentle boil, cover, and reduce the heat. Simmer until the rice is tender, the liquid is absorbed, and the chicken reaches 74°C internally. Let it rest for 2 minutes.
+
+Step 6 – Finish and serve
+
+Add lemon juice, fluff the rice with a fork, and sprinkle with parsley. Serve warm!
+
+
+Why this is perfect for your family
+
+- For the children: Soft chicken, colourful vegetables, and mild flavours.
+- For the adults: A balanced meal with protein, fibre, and carbohydrates.
+- For busy evenings: Everything cooks in one pan, saving time and cleaning.
+- For moving preparations: Most ingredients are easy to find, and frozen vegetables work perfectly.
+My little tip: You can prepare the chicken and chop the vegetables in the morning, then refrigerate them until dinner. This makes the evening even easier.
+
+Enjoy your family dinner! ❤️
+
+====================
+
+What made the difference: 
+
+Determining the number of people and children's ages , and not having enough time , the ai provided me with a practical and suitable meal .
+
+
+
+----------------------------------------------------------------------
+Message 3
+
+Tool used: ChatGPT
+
+====================
+
+Original prompt: Explain pensions
+
+====================
+
+Result: 
+
+The first prompt provides a comprehensive and general explanation of pensions which is an information I don't need and complicated for a 9 years child .
+
+
+==================== 
+
+Improved prompt: 
+
+I am a parent with a 9-year-old child who wants to understand why their grandmother no longer works. Explain what a pension is and why people receive it after retirement.
+
+Use simple language suitable for a 9-year-old, include an everyday example, and keep the explanation short and easy to understand.
+
+
+Result: 
+
+What Is a Pension?
+A pension is money that people receive when they are older and stop working. It helps them pay for things they need, like food, clothes, and bills.
+
+Think of it like this:
+
+Imagine Grandma worked as a teacher for 30 years. Every day, she went to school, taught children, and earned money.
+
+While she was working, some money was saved for her future. Now that Grandma is older and has retired, she doesn't need to go to work every day anymore. Instead, she receives money called a pension to help her enjoy life and pay for her needs.
+
+Why do people get a pension?
+
+Because after many years of working, people deserve to rest and enjoy their time with family, while still having money to live.
+
+Remember: A pension is a little like a thank-you gift for all the years someone has worked, helping them live comfortably when they retire!
+
+====================
+
+What made the difference: 
+
+Because told him I want the answer for a 9 years old child, the ai made its approach simple and age-appropriate, and explained its question to him.
+
+
+
+
+

@@ -1,0 +1,35 @@
+1. NOTICE PERIOD IN THE LEASE
+
+Article 6.1 of the lease requires the tenant to give THREE (3) MONTHS' notice. It also says notice must be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand delivery against a signed receipt.
+
+However, this three-month period is subject to the Housing Code. The statutory reduced-notice rule can apply.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): The employer is relocating its headquarters from Light City to Magrathea, and the tenant is moving with the company. This is an employer relocation.
+- Article(s) of the Housing Code: Article L-213, paragraph 2°.
+
+Article L-213 reduces the notice period to one month when the tenant is relocated by their employer. The tenant must state this reason in the notice letter and provide proof when sending it. The letter should therefore be accompanied by evidence of the employer relocation (for example, an employer letter or relocation confirmation).
+
+Note: The lease's property address is redacted in the supplied copy, so this analysis relies on the scenario information that the tenant is moving because their employer is relocating from Light City to Magrathea. The high-demand-area ground in Article L-213, paragraph 1° is not relied on here because the redacted property address does not independently establish that the rented home is in a listed area.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today (13 December 2026)
+- Estimated receipt by the landlord: in 2 days (assumption: 15 December 2026; actual postal delivery may differ)
+- Earliest possible departure: 15 January 2027, if the landlord receives the letter on 15 December 2026 and the one-month notice period runs from that receipt date.
+- Compatible with the move in 5 weeks: yes, on this estimate. Five weeks from 13 December 2026 is 17 January 2027, which is after 15 January 2027.
+- Explanation: Under Article L-214, the notice period starts on the day the landlord receives the notice, not the day it is posted. Under Article L-213, the applicable period is one month if the employer-relocation reason is stated and proof is supplied with the notice. Article L-215 says rent and charges are owed only for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement. The estimated date must be recalculated if the landlord receives the letter later than 15 December.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 — Method of payment | Requires the tenant to pay rent exclusively by direct debit. | Article L-220(a): a clause requiring payment of rent by direct debit is deemed unwritten. |
+| Article 4.2 — Late payment | Imposes a penalty equal to 10% of the rent for each week of delay. | Article L-220(b): a clause providing for penalties or fines for late payment of rent or charges is deemed unwritten. |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, the landlord's chosen partner. | Article L-220(d): a clause requiring insurance with an insurer chosen by the landlord is deemed unwritten. |
+| Article 7.5 — Pets | Strictly forbids keeping any pet whatsoever. | Article L-220(c): a clause forbidding pets is deemed unwritten, except for species classified as dangerous. |
+
+These clauses are deemed unwritten and have no effect. Under Article L-220, the rest of the lease continues to apply.
+
